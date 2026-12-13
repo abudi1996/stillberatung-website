@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stillberatung Mariam Mourad – Leopoldshafen</title>
+  <meta name="description" content="Stillberatung von Mariam Mourad in Leopoldshafen und Umgebung: Hausbesuch, Spielplatz, Spaziergang, online oder telefonisch. Jetzt Wunschtermin anfragen.">
+  <style>
+    :root{--rose:#b76e79;--rose-dark:#8f505b;--rose-light:#f7e9eb;--cream:#fdf8f5;--text:#333}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);background:var(--cream);line-height:1.65}
+    header{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 1.5rem;background:rgba(255,255,255,.96);box-shadow:0 2px 14px rgba(0,0,0,.06)}
+    .logo{font-weight:800;font-size:1.1rem;color:var(--rose-dark);text-decoration:none}
+    nav{display:flex;flex-wrap:wrap;gap:1rem}
+    nav a{color:var(--text);text-decoration:none;font-size:.93rem}
+    nav a:hover{color:var(--rose-dark)}
+    .site-version{position:fixed;top:6px;right:10px;z-index:100;font-size:.66rem;color:var(--rose-dark);background:rgba(255,255,255,.92);border:1px solid #e5d3d6;border-radius:999px;padding:.12rem .45rem;line-height:1.2;pointer-events:none}
+    .hero{padding:5rem 1.5rem 4rem;text-align:center;background:radial-gradient(circle at 20% 20%,#fff 0%,transparent 45%),linear-gradient(180deg,#fff 0%,var(--cream) 100%)}
+    .hero-inner{max-width:800px;margin:0 auto}
+    .eyebrow{display:inline-block;margin-bottom:1rem;padding:.45rem 1rem;border-radius:999px;background:var(--rose-light);color:var(--rose-dark);font-size:.85rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+    h1{margin:0 0 1rem;font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.15;color:var(--rose-dark)}
+    .hero p{font-size:1.12rem;margin:0 auto 2.2rem;max-width:640px}
+    .buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem}
+    .btn{display:inline-block;padding:.95rem 1.8rem;border-radius:999px;text-decoration:none;font-weight:700;transition:.2s}
+    .btn-primary{background:var(--rose);color:#fff}
+    .btn-primary:hover{background:var(--rose-dark)}
+    .btn-secondary{background:#fff;color:var(--rose-dark);border:1px solid #e5d3d6}
+    section{max-width:1080px;margin:0 auto;padding:4.5rem 1.5rem}
+    h2{margin:0 0 1rem;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--rose-dark)}
+    .section-intro{max-width:700px;margin-bottom:2.2rem}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+    .card{background:#fff;padding:1.7rem;border-radius:18px;box-shadow:0 6px 22px rgba(0,0,0,.06)}
+    .card h3{margin:0 0 .6rem;color:var(--rose-dark)}
+    .card p{margin:0;font-size:.98rem}
+    .about{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+    .about-text{background:#fff;padding:2rem;border-radius:20px;box-shadow:0 6px 22px rgba(0,0,0,.06)}
+    .about-photo{background:linear-gradient(135deg,var(--rose-light),#fff);border-radius:20px;min-height:320px;display:grid;place-items:center;text-align:center;padding:2rem;color:var(--rose-dark);font-weight:700}
+    .topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+    .topic{background:#fff;padding:1.3rem 1.5rem;border-radius:14px;box-shadow:0 4px 16px rgba(0,0,0,.05)}
+    .price-card{background:#fff;padding:2rem;border-radius:20px;box-shadow:0 6px 22px rgba(0,0,0,.06);text-align:center}
+    .price-card h3{margin:0 0 .4rem;color:var(--rose-dark)}
+    .price{font-size:2rem;font-weight:800;color:var(--rose-dark);margin:.6rem 0}
+    .price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+    .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;counter-reset:step}
+    .step{position:relative;background:#fff;padding:1.7rem 1.5rem 1.5rem;border-radius:18px;box-shadow:0 6px 22px rgba(0,0,0,.06)}
+    .step::before{counter-increment:step;content:counter(step);position:absolute;top:-16px;left:1.5rem;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:var(--rose);color:#fff;font-weight:800}
+    .variant-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem;margin-bottom:2rem}
+    .variant-card{background:#fff;padding:1.6rem;border-radius:18px;box-shadow:0 6px 22px rgba(0,0,0,.06);text-align:left;border:3px solid transparent;cursor:pointer;transition:.2s;font:inherit;width:100%}
+    .variant-card:hover{transform:translateY(-2px)}
+    .variant-card.active{border-color:var(--rose);background:var(--rose-light)}
+    .variant-card h3{margin:0 0 .5rem;color:var(--rose-dark)}
+    .variant-card p{margin:0;font-size:.95rem}
+    .variant-card .badge{display:inline-block;margin-bottom:.6rem;padding:.3rem .8rem;border-radius:999px;background:var(--rose);color:#fff;font-size:.78rem;font-weight:700}
+    .variant-card.active .badge{background:var(--rose-dark)}
+    .booking-choice{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-bottom:1.5rem}
+    .choice{background:#fff;padding:1.4rem;border-radius:16px;box-shadow:0 6px 22px rgba(0,0,0,.06);text-align:left;border:2px solid transparent;cursor:pointer;transition:.2s;font:inherit}
+    .choice:hover{transform:translateY(-2px)}
+    .choice.active{border-color:var(--rose)}
+    .choice h3{margin:0 0 .35rem;color:var(--rose-dark);font-size:1.05rem}
+    .choice p{margin:0;font-size:.92rem}
+    .choice .duration{display:inline-block;margin-top:.7rem;padding:.25rem .7rem;border-radius:999px;background:var(--rose-light);color:var(--rose-dark);font-size:.8rem;font-weight:700}
+    .booking-box{background:#fff;padding:1.5rem;border-radius:20px;box-shadow:0 8px 30px rgba(0,0,0,.07);overflow:hidden}
+    #cal-holder{width:100%;min-height:760px}
+    .variant{display:block}
+    .variant.hidden{display:none}
+    .notice{margin-top:1.2rem;padding:1rem 1.2rem;border-radius:12px;background:var(--rose-light);color:var(--rose-dark);font-size:.95rem}
+    .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+    footer{padding:2.5rem 1.5rem;text-align:center;font-size:.9rem;color:#777;background:#fff}
+    footer a{color:var(--rose-dark)}
+    @media(max-width:820px){.about{grid-template-columns:1fr}.about-photo{min-height:220px}}
+    @media(max-width:640px){header{flex-direction:column;align-items:flex-start}.hero{padding:3.5rem 1.2rem 3rem}section{padding:3.2rem 1.2rem}#cal-holder{min-height:820px}.site-version{top:4px;right:6px;font-size:.6rem}}
+  </style>
+</head>
+<body>
+<div class="site-version">v0.2.0</div>
+<header>
+  <a class="logo" href="#start">Stillberatung Mariam Mourad</a>
+  <nav>
+    <a href="#ueber-mich">Über mich</a>
+    <a href="#themen">Themen</a>
+    <a href="#preise">Preise</a>
+    <a href="#termin">Termin</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+</header>
+<main id="start">
+  <div class="hero">
+    <div class="hero-inner">
+      <span class="eyebrow">Stillberatung in Leopoldshafen & Umgebung</span>
+      <h1>Ruhig, einfühlsam und individuell<br>begleitet werden</h1>
+      <p>Ob Stillstart, Anlegen, Milchmenge, Schmerzen, Abpumpen oder Übergang zur Beikost: Ich nehme mir Zeit für deine Situation – ohne Druck und mit praktischen Lösungen.</p>
+      <div class="buttons">
+        <a class="btn btn-primary" href="#termin">Termin anfragen</a>
+        <a class="btn btn-secondary" href="#themen">Themen ansehen</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="ueber-mich">
+    <h2>Über mich</h2>
+    <div class="about">
+      <div class="about-text">
+        <p>Hallo, ich bin <strong>Mariam Mourad</strong>, Stillberaterin aus Eggenstein-Leopoldshafen. Ich begleite Familien einfühlsam und individuell rund um das Stillen, Abpumpen, Zufüttern und den Übergang zur Beikost.</p>
+        <p>Mir ist wichtig, dass du dich gehört, verstanden und nicht unter Druck gesetzt fühlst. Gemeinsam schauen wir, was zu dir, deinem Baby und deinem Alltag passt.</p>
+        <p>Beratungen sind möglich als <strong>Hausbesuch</strong>, auf einem <strong>Spielplatz</strong>, während eines <strong>Spaziergangs</strong>, online oder telefonisch.</p>
+      </div>
+      <div class="about-photo">Hier kann später<br>ein warmes Portraitfoto<br>von Mariam stehen.</div>
+    </div>
+  </section>
+
+  <section id="themen">
+    <h2>Wobei ich dich unterstützen kann</h2>
+    <p class="section-intro">Jede Stillbeziehung ist anders. Gemeinsam schauen wir, was zu dir, deinem Baby und deinem Alltag passt.</p>
+    <div class="topics">
+      <div class="topic"><strong>Stillstart & Anlegen</strong><br>Ruhige Begleitung in den ersten Tagen und Wochen nach der Geburt.</div>
+      <div class="topic"><strong>Schmerzen beim Stillen</strong><br>Wunde Brustwarzen, Milchstau, Blockaden oder unangenehmes Anlegen.</div>
+      <div class="topic"><strong>Milchmenge & Zufüttern</strong><br>Orientierung bei wenig Milch, viel Milch, Zufüttern oder Säuglingsnahrung.</div>
+      <div class="topic"><strong>Abpumpen</strong><br>Pumpe, Milchmengen, Aufbewahrung und Alltag mit abgepumpter Milch.</div>
+      <div class="topic"><strong>Stillen & Alltag</strong><br>Routine, Rückkehr in den Alltag, Stillen unterwegs und Familienplanung.</div>
+      <div class="topic"><strong>Übergang zur Beikost</strong><br>Entspannt den Übergang vom Stillen zur Beikost gestalten.</div>
+    </div>
+  </section>
+
+  <section id="preise">
+    <h2>Preise</h2>
+    <p class="section-intro">Die folgenden Preise sind als transparente Orientierung gedacht. Sie können bei besonderen Anlässen oder längeren Begleitungen individuell angepasst werden.</p>
+    <div class="price-grid">
+      <div class="price-card"><h3>Erstgespräch</h3><div class="price">kostenlos</div><p>Kurzes Kennenlernen am Telefon oder online, um zu klären, wie ich dich unterstützen kann.</p></div>
+      <div class="price-card"><h3>Stillberatung</h3><div class="price">auf Anfrage</div><p>Individuelle Beratung zu Hause, auf dem Spielplatz, beim Spaziergang, online oder telefonisch.</p></div>
+      <div class="price-card"><h3>Hausbesuch</h3><div class="price">auf Anfrage</div><p>Ausführliche Begleitung bei dir zu Hause in Leopoldshafen und Umgebung.</p></div>
+    </div>
+    <div class="notice" style="margin-top:1.5rem"><strong>Hinweis:</strong> Die konkreten Preise können hier noch ergänzt werden, sobald sie feststehen.</div>
+  </section>
+
+  <section id="ablauf">
+    <h2>So funktioniert die Terminanfrage</h2>
+    <p class="section-intro">Du wählst zuerst, wie du den Termin anfragen möchtest. Danach wählst du einen Wunschtermin mit genauer Uhrzeit. Die Anfrage ist zunächst unverbindlich und wird von mir persönlich bestätigt.</p>
+    <div class="steps">
+      <article class="step"><h3>Variante wählen</h3><p>Direkt Termin wählen oder zuerst die Terminart auswählen.</p></article>
+      <article class="step"><h3>Wunschtermin wählen</h3><p>Du siehst verfügbare Zeiten und wählst Datum sowie Uhrzeit.</p></article>
+      <article class="step"><h3>Fragen beantworten</h3><p>Du gibst Kontaktdaten, Informationen zu deinem Kind und dein Anliegen an.</p></article>
+      <article class="step"><h3>Persönliche Bestätigung</h3><p>Ich prüfe die Anfrage und bestätige den Termin anschließend.</p></article>
+    </div>
+  </section>
+
+  <section id="termin">
+    <h2>Termin anfragen</h2>
+    <p class="section-intro">
+      Wähle zuerst, wie du deinen Wunschtermin auswählen möchtest. Beide Varianten führen zu einer
+      <strong>Terminanfrage</strong>: Die gewählte Uhrzeit wird erst nach meiner persönlichen Bestätigung verbindlich.
+    </p>
+
+    <div class="variant-cards" id="variant-cards">
+      <button type="button" class="variant-card active" data-variant="variante-a">
+        <span class="badge">Variante A</span>
+        <h3>Direkt Termin wählen</h3>
+        <p>Du wählst direkt einen Termin für die Erstberatung. Anschließend gibst du in den Fragen den gewünschten Beratungsort an.</p>
+      </button>
+
+      <button type="button" class="variant-card" data-variant="variante-b">
+        <span class="badge">Variante B</span>
+        <h3>Terminart zuerst wählen</h3>
+        <p>Du wählst zunächst Erstberatung, kurzes Gespräch oder 30-minütige Beratung. Anschließend erscheint der passende Kalender.</p>
+      </button>
+    </div>
+
+    <!-- VARIANTE A: nur Erstberatung -->
+    <div id="variante-a" class="variant">
+      <div class="booking-box">
+        <div id="cal-holder-a"></div>
+      </div>
+
+      <div class="notice">
+        <strong>Variante A:</strong> Hier wird ausschließlich die Erstberatung verwendet.
+        Die Kundin wählt Datum und Uhrzeit und gibt anschließend in den Cal.com-Fragen den gewünschten
+        Beratungsort an: Hausbesuch, Spielplatz, Spaziergang oder anderes.
+      </div>
+    </div>
+
+    <!-- VARIANTE B: drei Terminarten -->
+    <div id="variante-b" class="variant hidden">
+      <div class="booking-choice" id="booking-choice">
+        <button type="button" class="choice active" data-link="mariammourad/erstberatung">
+          <h3>Erstberatung</h3>
+          <p>Ausführlicher erster Kontakt für deine individuelle Situation.</p>
+          <span class="duration">45 Minuten · Requires confirmation</span>
+        </button>
+
+        <button type="button" class="choice" data-link="mariammourad/15min">
+          <h3>Kurzes Gespräch</h3>
+          <p>Kurze Klärung, erste Einschätzung oder kurze Rückfrage.</p>
+          <span class="duration">15 Minuten</span>
+        </button>
+
+        <button type="button" class="choice" data-link="mariammourad/30min">
+          <h3>Beratung</h3>
+          <p>Individuelle Beratung zu deinem aktuellen Anliegen.</p>
+          <span class="duration">30 Minuten</span>
+        </button>
+      </div>
+
+      <div class="booking-box">
+        <div id="cal-holder-b"></div>
+      </div>
+
+      <div class="notice">
+        <strong>Variante B:</strong> Hier kannst du zwischen Erstberatung, kurzem Gespräch
+        und 30-minütiger Beratung wählen. Der passende Kalender wird anschließend geladen.
+      </div>
+    </div>
+
+    <div class="notice">
+      <strong>Bei der Terminanfrage werden abgefragt:</strong><br>
+      Vor- und Nachname, Telefonnummer, E-Mail-Adresse, Adresse, Name und Alter des Kindes,
+      Beschwerden bzw. Fragen sowie gegebenenfalls Details zum gewünschten Beratungsort.
+    </div>
+  </section>
+
+  <section id="kontakt">
+    <h2>Kontakt</h2>
+    <p class="section-intro">Du hast Fragen, bist unsicher, welche Beratungsform passt, oder möchtest zunächst kurz sprechen? Melde dich gern.</p>
+    <div class="contact-grid">
+      <div class="card"><h3>E-Mail</h3><p><a href="mailto:Kontakt@stillberaterin-mariam-mourad.de">Kontakt@stillberaterin-mariam-mourad.de</a></p></div>
+      <div class="card"><h3>Telefon</h3><p><a href="tel:+491795346751">+49 179 5346751</a></p></div>
+      <div class="card"><h3>Adresse</h3><p>Heidelberger Str. 9<br>76344 Eggenstein-Leopoldshafen</p></div>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>© 2026 Stillberatung Mariam Mourad · <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a></p>
+</footer>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+
+    function loadCalendar(holderId, calLink) {
+      const holder = document.getElementById(holderId);
+      holder.innerHTML = "";
+
+      const namespace = "cal_" + Date.now();
+
+      const container = document.createElement("div");
+      container.id = "my-cal-inline-" + namespace;
+      container.style.width = "100%";
+      container.style.height = "100%";
+      container.style.overflow = "scroll";
+      holder.appendChild(container);
+
+      const script = document.createElement("script");
+      script.type = "text/javascript";
+      script.textContent = `
+        (function (C, A, L) {
+          let p = function (a, ar) { a.q.push(ar); };
+          let d = C.document;
+          C.Cal = C.Cal || function () {
+            let cal = C.Cal;
+            let ar = arguments;
+            if (!cal.loaded) {
+              cal.ns = {};
+              cal.q = cal.q || [];
+              d.head.appendChild(d.createElement("script")).src = A;
+              cal.loaded = true;
+            }
+            if (ar[0] === L) {
+              const api = function () { p(api, arguments); };
+              const namespace = ar[1];
+              api.q = api.q || [];
+              if (typeof namespace === "string") {
+                cal.ns[namespace] = cal.ns[namespace] || api;
+                p(cal.ns[namespace], ar);
+                p(cal, ["initNamespace", namespace]);
+              } else {
+                p(cal, ar);
+              }
+              return;
+            }
+            p(cal, ar);
+          };
+        })(window, "https://app.cal.com/embed/embed.js", "init");
+
+        Cal("init", "${namespace}", { origin: "https://app.cal.com" });
+        Cal.config = Cal.config || {};
+        Cal.config.forwardQueryParams = true;
+
+        Cal.ns.${namespace}("inline", {
+          elementOrSelector: "#my-cal-inline-${namespace}",
+          config: { layout: "month_view", useSlotsViewOnSmallScreen: "true" },
+          calLink: "${calLink}"
+        });
+
+        Cal.ns.${namespace}("ui", {
+          cssVarsPerTheme: { light: { "cal-brand": "#b76e79" } },
+          hideEventTypeDetails: false,
+          layout: "month_view"
+        });
+      `;
+
+      document.body.appendChild(script);
+    }
+
+    document.querySelectorAll("#variant-cards .variant-card").forEach(function (button) {
+      button.addEventListener("click", function () {
+        document.querySelectorAll("#variant-cards .variant-card").forEach(function (b) {
+          b.classList.remove("active");
+        });
+        button.classList.add("active");
+
+        document.querySelectorAll(".variant").forEach(function (v) {
+          v.classList.add("hidden");
+        });
+
+        const target = button.dataset.variant;
+        document.getElementById(target).classList.remove("hidden");
+
+        if (target === "variante-a") {
+          loadCalendar("cal-holder-a", "mariammourad/erstberatung");
+        } else {
+          loadCalendar("cal-holder-b", "mariammourad/erstberatung");
+        }
+      });
+    });
+
+    document.querySelectorAll("#booking-choice .choice").forEach(function (button) {
+      button.addEventListener("click", function () {
+        document.querySelectorAll("#booking-choice .choice").forEach(function (b) {
+          b.classList.remove("active");
+        });
+        button.classList.add("active");
+
+        loadCalendar("cal-holder-b", button.dataset.link);
+      });
+    });
+
+    loadCalendar("cal-holder-a", "mariammourad/erstberatung");
+  });
+</script>
+</body>
+</html>
